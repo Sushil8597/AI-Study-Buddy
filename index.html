@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Study Buddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Study Buddy</h1>
+
+    <p>Your Personal AI Study Assistant</p>
+
+    <label>Select Feature:</label>
+
+    <select id="feature">
+
+        <option value="summarize">
+            Summarize Notes
+        </option>
+
+        <option value="quiz">
+            Generate Quiz
+        </option>
+
+        <option value="explain">
+            Explain Concept
+        </option>
+
+        <option value="improve">
+            Improve Answer
+        </option>
+
+    </select>
+
+    <label>Enter Notes or Topic:</label>
+
+    <textarea id="userInput"
+        placeholder="Enter your notes here..."></textarea>
+
+    <button id="generateBtn" onclick="generateAI()">
+        Generate Answer
+    </button>
+
+    <h3>AI Generated Result:</h3>
+
+    <div id="result">
+        Your answer will appear here.
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
